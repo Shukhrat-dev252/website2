@@ -1,0 +1,38 @@
+{% extends 'about/layout.html' %}
+
+{% block title %}My Details{% endblock %}
+
+{% block content %}
+<div class="features">
+    <h1>Detailed Information</h1>
+    <hr>
+    <ul>
+        <li><strong>Full Name:</strong> Shukhrat</li>
+        <li><strong>Skills:</strong> Python, Django, MySQL, Excel </li>
+        <li><strong>Interests:</strong> Web Development,Data Analysis, Football, Coding</li>
+    </ul>
+    <p>📚 My learning interests
+I am learning Python programming, especially:
+pandas (DataFrames, missing data, transformations)
+NumPy
+I am also studying SQL / MySQL
+I am working on data analysis concepts, especially data cleaning
+💻 My current work
+I am practicing:
+SQL queries (joins, filtering, database operations)
+Python DataFrame operations
+Django / Spring backend basics
+I often ask for:
+simple explanations
+step-by-step breakdowns
+deeper understanding (not just answers)
+📊 My study style
+I prefer beginner-friendly explanations
+I like detailed explanations for presentations and homework
+I often build presentations (for example: “Data Cleaning in Data Analysis”)
+🌍 Location (approximate)
+I am currently estimated to be in Bishkek, Kyrgyzstan</p>
+
+    <a href="{% url 'about' %}" class="btn btn-secondary">Back to Myself</a>
+</div>
+{% endblock %}

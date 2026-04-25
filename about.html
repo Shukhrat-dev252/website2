@@ -1,0 +1,13 @@
+{% extends 'about/layout.html' %}
+
+{% block title %}Myself{% endblock %}
+
+{% block content %}
+<div class="features">
+    <h1>About Me</h1>
+    <p>My name is <strong>Shukhrat</strong>.</p>
+    <p>This is the page where I can tell more about myself!</p>
+
+    <a href="{% url 'my_info' %}" class="btn btn-danger">This side for me</a>
+</div>
+{% endblock %}

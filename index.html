@@ -1,0 +1,56 @@
+{% extends 'about/layout.html' %}
+
+{% block title %}Main part{% endblock %}
+
+{% block content %}
+<div class="features container-fluid">
+    <div class="row">
+
+        <div class="col-md-8">
+            <h1 class="mb-4">List of Students</h1>
+
+            <form method="get" class="d-flex mb-3">
+                <input type="text" name="search" placeholder="Search by name..." class="form-control me-2">
+                <button type="submit" class="btn btn-info">Search</button>
+                <a href="{% url 'home' %}" class="btn btn-secondary ms-1">Reset</a>
+            </form>
+
+            <ul class="list-group mb-4">
+                {% for s in students %}
+                    <li class="list-group-item bg-dark text-white border-secondary d-flex justify-content-between align-items-center">
+                        <span>{{ s.name }} — {{ s.age }} лет</span>
+                        <div>
+                            <a href="{% url 'edit_student' s.id %}" class="btn btn-sm btn-info text-white">Edit</a>
+                            <a href="{% url 'delete_student' s.id %}"
+                               class="btn btn-sm btn-danger"
+                               onclick="return confirm('Вы уверены?')">Delete</a>
+                        </div>
+                    </li>
+                {% empty %}
+                    <p>No students found.</p>
+                {% endfor %}
+            </ul>
+        </div>
+
+        <div class="col-md-4">
+            <div class="p-3 border border-secondary rounded bg-dark shadow-sm">
+                <h3 class="text-warning fw-bold mb-4">Add Student</h3>
+
+                <form method="post">
+                    {% csrf_token %}
+                    <div class="mb-3">
+                        <label class="form-label text-white">Name</label>
+                        <input type="text" name="name" placeholder="Enter name" class="form-control" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label text-white">Age</label>
+                        <input type="number" name="age" placeholder="Enter age" class="form-control" required>
+                    </div>
+                    <button type="submit" class="btn btn-warning w-100">Save Student</button>
+                </form>
+            </div>
+        </div>
+
+    </div>
+</div>
+{% endblock %}

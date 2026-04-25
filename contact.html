@@ -1,0 +1,18 @@
+{% extends 'about/layout.html' %}
+
+{% block title %}Contact Me{% endblock %}
+
+{% block content %}
+<div class="features">
+    <h1>Contact Information</h1>
+    <hr class="border-secondary">
+
+    <div class="card bg-dark text-white border-info p-4 mt-4" style="max-width: 400px;">
+        <h3><i class="fa-solid fa-phone text-info"></i> Phone Number:</h3>
+        <p class="fs-4 mt-2">+996 774 49 49 21 </p> <h3 class="mt-4"><i class="fa-solid fa-envelope text-info"></i> Email:</h3>
+        <p class="fs-5">shukhrat.abdurasulov@.com</p>
+    </div>
+
+    <a href="{% url 'home' %}" class="btn btn-secondary mt-4">Back to Main</a>
+</div>
+{% endblock %}

@@ -1,0 +1,116 @@
+/* Основные цвета и фон */
+body {
+    background-color: #1a1a1a; /* Глубокий темный */
+    color: #e0e0e0;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    margin: 0;
+}
+
+/* Боковая панель (Aside) */
+aside {
+    background: linear-gradient(180deg, #111111 0%, #222222 100%);
+    border-right: 1px solid #333;
+    padding: 30px 20px;
+    height: 100vh;
+    position: fixed;
+    width: 250px;
+}
+
+aside .logo {
+    color: #ffc107; /* Желтый акцент */
+    font-size: 1.5rem;
+    font-weight: bold;
+    display: block;
+    margin: 15px 0;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+aside ul {
+    padding: 0;
+    margin-top: 40px;
+    list-style: none;
+}
+
+aside ul a {
+    text-decoration: none;
+    color: #bbb;
+    display: block;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+aside ul a:hover {
+    background: rgba(255, 193, 7, 0.1);
+    color: #ffc107;
+    transform: translateX(10px);
+}
+
+aside ul a li i {
+    margin-right: 10px;
+    width: 20px;
+}
+
+/* Основной контент */
+main {
+    margin-left: 270px;
+    padding: 40px;
+}
+
+/* Карточки и списки */
+.list-group-item {
+    background-color: #252525 !important;
+    border: 1px solid #333 !important;
+    margin-bottom: 10px;
+    border-radius: 12px !important;
+    transition: transform 0.2s;
+}
+
+.list-group-item:hover {
+    transform: scale(1.01);
+    border-color: #444 !important;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+/* Форма добавления (справа) */
+.col-md-4 .bg-dark {
+    background: #252525 !important;
+    border: 1px solid #333 !important;
+    border-radius: 20px !important;
+    padding: 25px !important;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+/* Поля ввода */
+.form-control {
+    background-color: #333 !important;
+    border: 1px solid #444 !important;
+    color: white !important;
+    border-radius: 8px !important;
+}
+
+.form-control:focus {
+    border-color: #ffc107 !important;
+    box-shadow: 0 0 0 0.25rem rgba(255, 193, 7, 0.25) !important;
+}
+
+/* Кнопки */
+.btn-warning {
+    background: linear-gradient(45deg, #ffc107, #ff9800) !important;
+    border: none !important;
+    font-weight: bold !important;
+    color: #000 !important;
+    text-transform: uppercase;
+}
+
+.btn-info {
+    background: #0dcaf0 !important;
+    border-radius: 8px !important;
+}
+
+.btn-danger {
+    background: #dc3545 !important;
+    border-radius: 8px !important;
+}
